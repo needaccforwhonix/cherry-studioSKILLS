@@ -1,10 +1,10 @@
 {
   "minAppVersion": "2.1.4",
   "sourceAppVersion": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/releases/releases#get-the-latest-release\",\"status\":\"404\"}",
-  "revision": 8,
+  "revision": 9,
   "schemaVersion": 3,
   "files": {
-    "models.json": "dfe6c97b83c966f3",
+    "models.json": "58ffd7667dca4c3f",
     "providers.json": "7dc81364b9218131",
     "provider-models.json": "56d0198868d00370"
   }
